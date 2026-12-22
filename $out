@@ -1,0 +1,17 @@
+
+The following files have been resolved:
+   org.springframework.boot:spring-boot-starter-web:jar:3.5.6:compile -- module spring.boot.starter.web [auto]
+   org.springframework.boot:spring-boot-starter-security:jar:3.5.6:compile -- module spring.boot.starter.security [auto]
+   org.springframework.boot:spring-boot-starter-validation:jar:3.5.6:compile -- module spring.boot.starter.validation [auto]
+   org.springframework.boot:spring-boot-starter-data-jpa:jar:3.5.6:compile -- module spring.boot.starter.data.jpa [auto]
+   org.flywaydb:flyway-core:jar:11.7.2:compile -- module flyway.core (auto)
+   org.flywaydb:flyway-mysql:jar:11.7.2:compile -- module flyway.mysql (auto)
+   com.mysql:mysql-connector-j:jar:9.4.0:runtime -- module mysql.connector.j (auto)
+   io.jsonwebtoken:jjwt-api:jar:0.12.6:compile -- module jjwt.api (auto)
+   io.jsonwebtoken:jjwt-impl:jar:0.12.6:runtime -- module jjwt.impl (auto)
+   io.jsonwebtoken:jjwt-jackson:jar:0.12.6:runtime -- module jjwt.jackson (auto)
+   org.springframework.boot:spring-boot-starter-actuator:jar:3.5.6:compile -- module spring.boot.starter.actuator [auto]
+   org.springframework.boot:spring-boot-starter-test:jar:3.5.6:test -- module spring.boot.starter.test [auto]
+   org.springframework.security:spring-security-test:jar:6.5.5:test -- module spring.security.test [auto]
+   com.h2database:h2:jar:2.3.232:test -- module com.h2database [auto]
+
